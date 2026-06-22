@@ -1,0 +1,154 @@
+# Hotel Subsidy Solutions
+
+> State Tourism Policy Advisory for Hotel & Resort Developers Across India
+
+Expert advisory website for hotel, resort, and homestay developers on state tourism policies across India — Maharashtra MTP 2024, Gujarat, Rajasthan, Karnataka, Andhra Pradesh, Telangana, and Madhya Pradesh.
+
+## Canonical site
+- https://www.hotelsubsidysolutions.com
+- Sitemap: https://www.hotelsubsidysolutions.com/sitemap.xml
+- RSS feed: https://www.hotelsubsidysolutions.com/feed.xml
+
+## What we help with
+- State tourism policy advisory across 7 Indian states
+- Maharashtra Tourism Policy 2024 — zones A, B, C, STZ, stamp duty NOC, PRC, FSI
+- Gujarat, Rajasthan, Karnataka, AP, Telangana, MP — registration, capital subsidy, stamp duty, SGST/GST
+- Stamp duty NOC from Directorate of Tourism **before** land purchase
+- Directorate of Tourism NOC for tourism FSI
+- Provisional Registration Certificate (PRC) after building sanction
+- Capital subsidy (20% of FCI, cap ₹20 Cr), SGST refund, electricity duty exemption
+- Online subsidy calculator for project estimates
+
+## Application sequence (canonical order)
+1. Contact advisory team for eligibility review
+2. Stamp duty NOC from Directorate of Tourism (before land purchase)
+3. Land purchase or lease with exemption applied
+4. DoT NOC for tourism FSI
+5. Building sanction with additional tourism FSI
+6. PRC registration after building sanction
+7. Commercial operations and annual incentive claims
+
+## Key pages
+- [State tourism policies India — hotel subsidy hub](https://www.hotelsubsidysolutions.com): Gujarat, Rajasthan, Karnataka, AP, Telangana, MP & Maharashtra tourism policy guides
+- [State tourism policies index](https://www.hotelsubsidysolutions.com/state-tourism-policies): India state-wise hotel incentive guides
+- [Gujarat tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/gujarat): Gujarat Tourism Policy 2021–25 guide for hotel developers: 20% capital subsidy, 100% stamp duty reimbursement, 5% intere
+- [Rajasthan tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/rajasthan): Rajasthan Tourism Policy 2025 (RTUP) guide: stamp duty exemption, double FAR, heritage hotel incentives, capital subsidy
+- [Karnataka tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/karnataka): Karnataka Tourism Policy 2024–29 for hotel developers: 25% capital subsidy outside Bengaluru, stamp duty exemption, land
+- [Andhra Pradesh tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/andhra-pradesh): Andhra Pradesh Tourism Policy 2024–29 (APTP): 100% stamp duty reimbursement, 25% MSME capital subsidy, SGST refund up to
+- [Telangana tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/telangana): Telangana Tourism Policy 2025–30 for hotel developers: tiered capital subsidy, GST reimbursement, land conversion waiver
+- [Madhya Pradesh tourism policy guide](https://www.hotelsubsidysolutions.com/state-tourism-policies/madhya-pradesh): Madhya Pradesh Tourism Policy 2025 for hotel developers: 15% capital subsidy, stamp duty reimbursement, heritage hotel i
+- [Maharashtra Tourism Policy 2024 guide](https://www.hotelsubsidysolutions.com/maharashtra-tourism-policy-2024): Full policy breakdown
+- [Hotel subsidy calculator](https://www.hotelsubsidysolutions.com/hotel-subsidy-calculator): Estimate incentives by state — Maharashtra, Gujarat, Rajasthan & more
+- [FSI for tourism hotels](https://www.hotelsubsidysolutions.com/fsi-waiver-hotels-maharashtra): Additional FSI by road width
+- [Stamp duty exemption](https://www.hotelsubsidysolutions.com/stamp-duty-exemption-tourism): 50–100% by zone, NOC before land purchase
+- [Capital investment subsidy](https://www.hotelsubsidysolutions.com/capital-investment-subsidy-hotels): 20% FCI, ₹20 Cr cap
+- [SGST reimbursement](https://www.hotelsubsidysolutions.com/sgst-refund-hotels-maharashtra): Zone-wise net SGST refund
+- [How to apply](https://www.hotelsubsidysolutions.com/how-to-apply-mtdc-subsidy): 7-step application sequence
+- [How to apply — Gujarat](https://www.hotelsubsidysolutions.com/how-to-apply-gujarat-tourism-subsidy): How to apply under Gujarat Tourism Policy 2021–25: High Priority Destination check, Gujarat Tourism registration, MoT ce
+- [How to apply — Rajasthan](https://www.hotelsubsidysolutions.com/how-to-apply-rajasthan-tourism-subsidy): How to apply under Rajasthan Tourism Policy 2025 (RTUP): tourism unit registration, RIPS capital vs SGST election, stamp
+- [How to apply — Karnataka](https://www.hotelsubsidysolutions.com/how-to-apply-karnataka-tourism-subsidy): How to apply under Karnataka Tourism Policy 2024–29: Tourism Investment Facilitation Cell registration, stamp duty exemp
+- [How to apply — Andhra Pradesh](https://www.hotelsubsidysolutions.com/how-to-apply-andhra-pradesh-tourism-subsidy): How to apply under Andhra Pradesh Tourism Policy 2024–29: single-window registration, stamp duty & conversion waivers be
+- [How to apply — Telangana](https://www.hotelsubsidysolutions.com/how-to-apply-telangana-tourism-subsidy): How to apply under Telangana Tourism Policy 2025–30: tier classification by investment band, Telangana Tourism registrat
+- [How to apply — Madhya Pradesh](https://www.hotelsubsidysolutions.com/how-to-apply-madhya-pradesh-tourism-subsidy): How to apply under Madhya Pradesh Tourism Policy 2025 via invest.mp.gov.in: hotel category classification, stamp duty re
+- [Rajasthan Tourism Policy 2025 | Heritage Hotel Subsidy & RTUP Guide](https://www.hotelsubsidysolutions.com/heritage-hotel-subsidy-rajasthan): Rajasthan Tourism Policy 2025 heritage hotel guide: pre-1950 fort, palace & haveli conversions under RTUP. Stamp duty ex
+- [Rajasthan Tourism Policy 2025 | Stamp Duty Exemption for Hotels & Resorts](https://www.hotelsubsidysolutions.com/stamp-duty-exemption-rajasthan-tourism): Rajasthan Tourism Policy 2025 stamp duty guide: 75% exemption + 25% reimbursement on land sale/lease for RTUP tourism un
+- [Rajasthan Tourism Policy 2025 | RIPS Capital Subsidy vs SGST Guide](https://www.hotelsubsidysolutions.com/capital-subsidy-vs-sgst-rajasthan-rips): Rajasthan RIPS 2024 election guide for hotels: compare 10–20% capital subsidy vs 75% SGST reimbursement, annual ceilings
+- [Rajasthan Tourism Policy 2025 | Double FAR for Tourism Hotels Guide](https://www.hotelsubsidysolutions.com/double-far-rajasthan-tourism-hotels): Rajasthan RTUP 2025 double FAR guide: FAR 4.0 without betterment levy for registered tourism units, building plan sancti
+- [Gujarat Tourism Policy 2021–25 | High Priority Destination Hotel Guide](https://www.hotelsubsidysolutions.com/gujarat-priority-destination-hotel-incentives): Gujarat Tourism Policy High Priority Destination guide: 20% capital subsidy, 100% stamp duty reimbursement, interest sub
+- [Gujarat Tourism Policy 2021–25 | Stamp Duty Reimbursement for Hotels](https://www.hotelsubsidysolutions.com/stamp-duty-reimbursement-gujarat-tourism): Gujarat Tourism Policy stamp duty guide: 100% reimbursement on first land transaction for High Priority Destination hote
+- [Gujarat Tourism Policy 2021–25 | Hotel Capital Subsidy Guide](https://www.hotelsubsidysolutions.com/capital-subsidy-gujarat-tourism-hotels): Gujarat Tourism Policy capital subsidy for hotels: 20% FCI in priority destinations, 15% elsewhere, eligible FCI rules, 
+- [Gujarat Tourism Policy 2021–25 | Interest Subvention & Electricity Duty Guide](https://www.hotelsubsidysolutions.com/interest-subvention-electricity-duty-gujarat-tourism): Gujarat Tourism Policy interest subvention and electricity duty guide: 5% loan subsidy up to ₹25 lakh/year, 5-year power
+- [Karnataka Tourism Policy 2024–29 | Hotel Subsidy Outside Bengaluru Guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-outside-bengaluru-karnataka): Karnataka Tourism Policy hotel subsidy outside Bengaluru: up to 25% capital subsidy (₹10 Cr cap), +5% for women/SC/ST in
+- [Karnataka Tourism Policy 2024–29 | Bengaluru Hotel Incentive Guide](https://www.hotelsubsidysolutions.com/bengaluru-hotel-tourism-incentive-karnataka): Karnataka Tourism Policy Bengaluru hotel guide: reduced capital subsidy within BBMP, stamp duty exemption, MICE and prem
+- [Karnataka Tourism Policy 2024–29 | Stamp Duty Exemption for Hotels](https://www.hotelsubsidysolutions.com/stamp-duty-exemption-karnataka-tourism): Karnataka Tourism Policy stamp duty guide: 100% exemption on land and loan documents, registration charge relief, applic
+- [Karnataka Tourism Policy 2024–29 | Land Conversion Fee Reimbursement Guide](https://www.hotelsubsidysolutions.com/land-conversion-fee-karnataka-tourism): Karnataka Tourism Policy land conversion guide: fee reimbursement for new and expansion tourism projects, conversion ord
+- [Andhra Pradesh Tourism Policy 2024–29 | SGST Reimbursement for Hotels](https://www.hotelsubsidysolutions.com/sgst-reimbursement-andhra-pradesh-tourism-hotels): Andhra Pradesh Tourism Policy SGST guide: up to 100% reimbursement for 15 years, project scale tiers, MSME vs large clas
+- [Andhra Pradesh Tourism Policy 2024–29 | Stamp Duty Reimbursement Guide](https://www.hotelsubsidysolutions.com/stamp-duty-reimbursement-ap-tourism): Andhra Pradesh Tourism Policy stamp duty guide: 100% reimbursement on tourism land purchase/lease, pre-approval before t
+- [Andhra Pradesh Tourism Policy 2024–29 | MSME Capital Subsidy Guide](https://www.hotelsubsidysolutions.com/msme-capital-subsidy-ap-tourism): Andhra Pradesh Tourism Policy MSME guide: 25% capital subsidy for small/medium tourism units, classification thresholds,
+- [Andhra Pradesh Tourism Policy 2024–29 | Coastal Tourism Hotel Incentives](https://www.hotelsubsidysolutions.com/coastal-tourism-hotel-incentives-ap): Andhra Pradesh coastal tourism guide: Vizag and circuit hotel incentives, DMO anchor hub support, 100% stamp duty, SGST 
+- [Telangana Tourism Policy 2025–30 | Hyderabad HMDA Hotel Incentive Guide](https://www.hotelsubsidysolutions.com/hyderabad-hmda-hotel-tourism-incentives): Telangana Tourism Policy Hyderabad guide: tiered capital subsidy and GST reimbursement for HMDA hotels, MICE venues, inv
+- [Telangana Tourism Policy 2025–30 | District Tourism Incentive Guide](https://www.hotelsubsidysolutions.com/district-tourism-incentives-telangana): Telangana Tourism Policy district guide: Warangal heritage circuit, rural tourism capital subsidy tiers, eco-zone incent
+- [Telangana Tourism Policy 2025–30 | GST Reimbursement for Hotels Guide](https://www.hotelsubsidysolutions.com/gst-reimbursement-telangana-tourism-hotels): Telangana Tourism Policy GST reimbursement guide: tier-based net GST recovery, claim process after COD, stacking with ca
+- [Telangana Tourism Policy 2025–30 | Land Conversion Waiver Guide](https://www.hotelsubsidysolutions.com/land-conversion-waiver-telangana-tourism): Telangana Tourism Policy land conversion guide: charge waiver for tourism-designated land use, tier-based benefits, appl
+- [Madhya Pradesh Tourism Policy 2025 | Hotel Capital Subsidy Guide](https://www.hotelsubsidysolutions.com/capital-subsidy-madhya-pradesh-tourism-hotels): Madhya Pradesh Tourism Policy capital subsidy: 15% FCI for standard, deluxe, resort, and heritage hotels, category caps 
+- [Madhya Pradesh Tourism Policy 2025 | Mega Tourism Project Grants Guide](https://www.hotelsubsidysolutions.com/mega-tourism-project-mp-grants): Madhya Pradesh mega tourism guide: 15–30% capital grants for ₹100 Cr+ projects, ₹90 Cr cap, tourism land bank e-tenderin
+- [Madhya Pradesh Tourism Policy 2025 | Heritage Hotel Subsidy Guide](https://www.hotelsubsidysolutions.com/heritage-hotel-subsidy-madhya-pradesh): Madhya Pradesh heritage hotel guide: 15% capital subsidy (max ₹2 Cr), ₹3 Cr min FCI, Khajuraho/Orchha/Mandu circuits, he
+- [Madhya Pradesh Tourism Policy 2025 | Invest MP Registration Guide](https://www.hotelsubsidysolutions.com/invest-mp-tourism-registration-guide): Invest MP tourism registration guide: invest.mp.gov.in hotel project setup, category classification, Tourism Investment 
+- [Madhya Pradesh Tourism Policy 2025 | Stamp Duty Reimbursement Guide](https://www.hotelsubsidysolutions.com/stamp-duty-reimbursement-mp-tourism): Madhya Pradesh Tourism Policy stamp duty guide: reimbursement on land purchase/lease/mortgage, heritage hotel priority, 
+- [Tourism zones A/B/C/STZ](https://www.hotelsubsidysolutions.com/tourism-zones-maharashtra): Zone comparison tables
+- [FAQ](https://www.hotelsubsidysolutions.com/faq): 14 common MTP 2024 questions
+- [City guides index](https://www.hotelsubsidysolutions.com/cities): Hotel subsidy guides for 24 cities across 7 states
+- [Blog](https://www.hotelsubsidysolutions.com/blog): Policy analysis and how-to articles
+- [About us](https://www.hotelsubsidysolutions.com/about): Advisory credentials and scope
+- [Mumbai hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-mumbai): Hotel subsidy guide for Mumbai, Thane & Navi Mumbai under Maharashtra Tourism Policy 2024. Zone A incentives, BMC FSI ru
+- [Pune hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-pune): Complete hotel subsidy guide for Pune under MTP 2024. Zone B benefits, PMC development rules, mega project thresholds, a
+- [Nashik hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-nashik): Hotel subsidy guide for Nashik under Maharashtra Tourism Policy 2024. Zone B stamp duty, SGST, capital subsidy, FSI rule
+- [Nagpur hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-nagpur): Hotel subsidy guide for Nagpur under MTP 2024. Zone B incentives plus zero premium on additional FSI, making Nagpur one 
+- [Konkan Coast hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-konkan): Hotel & resort subsidy guide for Konkan (Ratnagiri, Sindhudurg, Alibaug) under MTP 2024. Maximum incentive zone with zer
+- [Ahmedabad hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-ahmedabad): Hotel subsidy guide for Ahmedabad under Gujarat Tourism Policy 2021–25. Capital investment subsidy, stamp duty reimburse
+- [Surat hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-surat): Hotel and resort subsidy guide for Surat under Gujarat Tourism Policy 2021–25. Capital subsidy, stamp duty reimbursement
+- [Kutch hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-kutch): Hotel and resort subsidy guide for Kutch (Rann of Kutch, Bhuj, Mandvi) under Gujarat Tourism Policy. High Priority Desti
+- [Vadodara hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-vadodara): Hotel subsidy guide for Vadodara under Gujarat Tourism Policy 2021–25. Laxmi Vilas Palace circuit, business travel, and 
+- [Dwarka hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-dwarka): Hotel and hospitality subsidy guide for Dwarka under Gujarat Tourism Policy. High Priority Destination rates for pilgrim
+- [Jaipur hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-jaipur): Hotel subsidy guide for Jaipur under Rajasthan Tourism Unit Policy 2025 and RIPS 2024. Heritage hotels, business hotels,
+- [Udaipur hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-udaipur): Hotel and resort subsidy guide for Udaipur under RTUP 2025. Lake-view resorts, palace hotels, and heritage properties — 
+- [Jodhpur hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-jodhpur): Hotel subsidy guide for Jodhpur under Rajasthan Tourism Unit Policy 2025. Blue City heritage hotels, desert camps, and r
+- [Jaisalmer hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-jaisalmer): Hotel and desert camp subsidy guide for Jaisalmer under Rajasthan Tourism Unit Policy 2025. Golden Fort circuit, Sam san
+- [Bikaner hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-bikaner): Hotel subsidy guide for Bikaner under RTUP 2025. Junagarh Fort circuit, Shekhawati haveli tourism, and desert resort dev
+- [Bengaluru hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-bengaluru): Hotel subsidy guide for Bengaluru under Karnataka Tourism Policy 2024–29. BBMP-area capital subsidy rates, stamp duty ex
+- [Mysuru hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-mysuru): Hotel and resort subsidy guide for Mysuru under Karnataka Tourism Policy 2024–29. Full 25% capital subsidy outside Benga
+- [Mangaluru hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-mangaluru): Hotel and beach resort subsidy guide for Mangaluru (Mangalore) under Karnataka Tourism Policy 2024–29. Coastal tourism, 
+- [Hampi hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-hampi): Hotel and resort subsidy guide for Hampi under Karnataka Tourism Policy 2024–29. UNESCO World Heritage tourism, full 25%
+- [Hubballi hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-hubballi): Hotel subsidy guide for Hubballi-Dharwad under Karnataka Tourism Policy 2024–29. North Karnataka business hub, full outs
+- [Visakhapatnam hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-visakhapatnam): Hotel and resort subsidy guide for Visakhapatnam (Vizag) under Andhra Pradesh Tourism Policy 2024–29. Coastal tourism, p
+- [Tirupati hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-tirupati): Hotel subsidy guide for Tirupati under Andhra Pradesh Tourism Policy 2024–29. Pilgrimage tourism hotels, lodges, and hos
+- [Vijayawada hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-vijayawada): Hotel subsidy guide for Vijayawada under AP Tourism Policy 2024–29. Business hotels, Kanaka Durga pilgrimage tourism, an
+- [Amaravati hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-amaravati): Hotel subsidy guide for Amaravati capital region under Andhra Pradesh Tourism Policy 2024–29. Government hub hospitality
+- [Hyderabad hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-hyderabad): Hotel subsidy guide for Hyderabad under Telangana Tourism Policy 2025–30. HMDA-tier capital subsidy, GST reimbursement, 
+- [Warangal hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-warangal): Hotel subsidy guide for Warangal under Telangana Tourism Policy 2025–30. Heritage tourism (Warangal fort, Ramappa temple
+- [Karimnagar hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-karimnagar): Hotel subsidy guide for Karimnagar under Telangana Tourism Policy 2025–30. District circuit incentives, heritage and rur
+- [Nizamabad hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-nizamabad): Hotel subsidy guide for Nizamabad under Telangana Tourism Policy 2025–30. North Telangana district circuit incentives, h
+- [Indore hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-indore): Hotel subsidy guide for Indore under Madhya Pradesh Tourism Policy 2025. Deluxe hotel category (50+ rooms), stamp duty r
+- [Bhopal hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-bhopal): Hotel subsidy guide for Bhopal under Madhya Pradesh Tourism Policy 2025. State capital business hotels, lake tourism, an
+- [Khajuraho hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-khajuraho): Hotel and heritage property subsidy guide for Khajuraho under MP Tourism Policy 2025. UNESCO heritage circuit, heritage 
+- [Gwalior hotel subsidy guide](https://www.hotelsubsidysolutions.com/hotel-subsidy-gwalior): Hotel subsidy guide for Gwalior under Madhya Pradesh Tourism Policy 2025. Gwalior Fort heritage circuit, palace conversi
+
+## City guides
+- [Mumbai hotel subsidy](https://www.hotelsubsidysolutions.com/hotel-subsidy-mumbai): Hotel subsidy guide for Mumbai, Thane & Navi Mumbai under Maharashtra Tourism Policy 2024. Zone A incentives, BMC FSI rules, mega project thresholds, and application process.
+- [Pune hotel subsidy](https://www.hotelsubsidysolutions.com/hotel-subsidy-pune): Complete hotel subsidy guide for Pune under MTP 2024. Zone B benefits, PMC development rules, mega project thresholds, and step-by-step incentive claims for hotels & resorts.
+- [Nashik hotel subsidy](https://www.hotelsubsidysolutions.com/hotel-subsidy-nashik): Hotel subsidy guide for Nashik under Maharashtra Tourism Policy 2024. Zone B stamp duty, SGST, capital subsidy, FSI rules, and vineyard resort opportunities.
+- [Nagpur hotel subsidy](https://www.hotelsubsidysolutions.com/hotel-subsidy-nagpur): Hotel subsidy guide for Nagpur under MTP 2024. Zone B incentives plus zero premium on additional FSI, making Nagpur one of Maharashtra's most cost-effective hotel investment destinations.
+- [Konkan Coast hotel subsidy](https://www.hotelsubsidysolutions.com/hotel-subsidy-konkan): Hotel & resort subsidy guide for Konkan (Ratnagiri, Sindhudurg, Alibaug) under MTP 2024. Maximum incentive zone with zero-premium FSI and beach tourism opportunities.
+
+## Blog articles
+- [MTP 2024 vs Tourism Policy 2016 — What Changed for Hotel Developers](https://www.hotelsubsidysolutions.com/blog/mtp-2024-vs-tourism-policy-2016): Side-by-side comparison of Maharashtra Tourism Policy 2024 and the 2016 policy. New incentive rates, zone changes, FSI rules, eligibility windows, and transition provisions for hotel projects.
+- [How to Get PRC from Directorate of Tourism — Step-by-Step Guide](https://www.hotelsubsidysolutions.com/blog/how-to-get-prc-directorate-of-tourism): PRC is issued after building sanction. Guide to the correct sequence: contact our team, stamp duty NOC prior to land purchase, DoT NOC for FSI, building sanction, then PRC.
+- [Stamp Duty Savings Example — ₹10 Cr Land Purchase in Zone B](https://www.hotelsubsidysolutions.com/blog/stamp-duty-savings-example-zone-b): Worked example of stamp duty exemption under MTP 2024 for a ₹10 crore hotel land deal in Zone B (Pune/Nashik/Nagpur). Calculate savings on sale deed, lease, and mortgage instruments.
+- [FSI Rules for Hotels — BMC Mumbai vs Rest of Maharashtra](https://www.hotelsubsidysolutions.com/blog/fsi-rules-hotels-bmc-mumbai): How additional FSI works for hotels under MTP 2024 in BMC Mumbai versus Pune, Nagpur, and Konkan. Road width limits, premium rates, zero-premium zones, and recreational floor provisions.
+- [Mega Tourism Project Thresholds Explained by Zone](https://www.hotelsubsidysolutions.com/blog/mega-tourism-project-thresholds): FCI and employment thresholds for Mega and Ultra-Mega tourism projects under MTP 2024. Zone-wise requirements and enhanced benefits for large hotel and resort developments.
+- [Agro Tourism & Homestay Subsidies Under MTP 2024](https://www.hotelsubsidysolutions.com/blog/agro-tourism-homestay-subsidy-mtp-2024): Capital subsidy, stamp duty, SGST, and industry status benefits for agro-tourism, farm stays, homestays, and B&B properties under Maharashtra Tourism Policy 2024.
+- [Gujarat Tourism Policy 2021–25 — High Priority Destination Hotel Guide](https://www.hotelsubsidysolutions.com/blog/gujarat-high-priority-destination-hotel-guide): How to verify Gujarat High Priority Tourism Destination status before land purchase. 20% capital subsidy, 100% stamp duty reimbursement, and GTP 2021–25 application tips for hotel developers.
+- [Rajasthan Tourism Policy 2025 — Heritage Hotels & RTUP/RIPS Guide](https://www.hotelsubsidysolutions.com/blog/heritage-hotels-rajasthan-rtup-rips): Convert forts, palaces, and pre-1950 havelis into heritage hotels under RTUP 2025. Double FAR, 75% stamp duty relief, and RIPS capital or SGST benefits explained.
+- [Karnataka Tourism Policy 2024–29 — Hotel Subsidy Outside Bengaluru](https://www.hotelsubsidysolutions.com/blog/karnataka-hotel-subsidy-outside-bengaluru): Why hotel projects outside Bengaluru Urban qualify for up to 25% capital subsidy under KTP 2024–29. BBMP vs rest-of-state rates, stamp duty exemption, and registration steps.
+- [Andhra Pradesh Tourism Policy 2024–29 — Coastal Hotel Incentives](https://www.hotelsubsidysolutions.com/blog/andhra-pradesh-coastal-tourism-hotel-incentives): Visakhapatnam and AP coastal hotel projects: 100% stamp duty reimbursement, up to 15-year SGST window, and MSME capital subsidy under Andhra Pradesh Tourism Policy.
+- [Telangana Tourism Policy 2025–30 — Hyderabad vs District Incentives](https://www.hotelsubsidysolutions.com/blog/telangana-hyderabad-vs-district-hotel-incentives): HMDA tier vs district tourism circuit under Telangana Tourism Policy 2025–30. Capital subsidy, GST reimbursement, and when to choose Warangal or Karimnagar over Hyderabad.
+- [Madhya Pradesh Tourism Policy 2025 — Hotel Application Guide](https://www.hotelsubsidysolutions.com/blog/madhya-pradesh-tourism-policy-2025-hotel-guide): MP hotel subsidy guide: 15% capital across categories, Invest MP registration, 3-year compliance rule, and heritage hotel incentives for Khajuraho and Orchha.
+- [Rajasthan Tourism Policy 2025 — RIPS Capital vs SGST: Which to Elect](https://www.hotelsubsidysolutions.com/blog/rajasthan-rips-capital-vs-sgst-election): RTUP hotels must choose RIPS Option I (75% SGST) or Option II (capital subsidy). Model both tracks before registration — election is irrevocable for the project life.
+- [Rajasthan Tourism Policy 2025 — Stamp Duty Exemption Before Land Purchase](https://www.hotelsubsidysolutions.com/blog/rajasthan-stamp-duty-rtup-before-land-purchase): RTUP 2025 grants 75% stamp duty exemption plus 25% reimbursement on eligible tourism land. Register intent and structure the transaction before executing sale deeds.
+- [Gujarat Tourism Policy 2021–25 — Stamp Duty Reimbursement Checklist](https://www.hotelsubsidysolutions.com/blog/gujarat-stamp-duty-reimbursement-checklist): Gujarat reimburses 100% stamp duty on the first land transaction for eligible tourism destinations — but only after COD and with prior Gujarat Tourism registration.
+- [Gujarat Tourism Policy 2021–25 — Interest Subvention & Electricity Duty for Hotels](https://www.hotelsubsidysolutions.com/blog/gujarat-interest-subvention-electricity-hotels): GTP offers up to 5% interest subvention (max ₹25 lakh/year × 5 years) and 5-year electricity duty exemption for eligible hotel projects in municipal corporation areas.
+- [Karnataka Tourism Policy 2024–29 — Stamp Duty Exemption Before Land Purchase](https://www.hotelsubsidysolutions.com/blog/karnataka-stamp-duty-before-land-purchase): KTP requires stamp duty exemption application before executing land documents. Missing this step is the most common Karnataka tourism incentive error.
+- [Karnataka Tourism Policy 2024–29 — Bengaluru MICE Hotel Incentive Rates](https://www.hotelsubsidysolutions.com/blog/bengaluru-mice-hotel-ktp-rates): Hotels inside Bengaluru Urban (BBMP) receive lower capital subsidy than outside-Bengaluru projects — but stamp duty partial relief and MICE demand can still justify urban investment.
+- [Andhra Pradesh Tourism Policy 2024–29 — 15-Year SGST Reimbursement Explained](https://www.hotelsubsidysolutions.com/blog/ap-sgst-15-year-reimbursement-window): APTP offers up to 100% SGST reimbursement for up to 15 years — one of India's longest windows. Model cumulative SGST recovery before choosing capital subsidy track.
+- [Andhra Pradesh Tourism Policy 2024–29 — MSME Capital Subsidy for Pilgrimage Hotels](https://www.hotelsubsidysolutions.com/blog/ap-msme-capital-subsidy-pilgrimage-hotels): Tirupati and pilgrimage markets qualify for up to 25% MSME capital subsidy under APTP — ideal for smaller room-count hotels and lodges with stable footfall.
+- [Telangana Tourism Policy 2025–30 — GST Reimbursement for 10 Years](https://www.hotelsubsidysolutions.com/blog/telangana-gst-reimbursement-10-year-guide): District circuit hotels can claim up to 75% GST reimbursement for 10 years. HMDA projects receive lower rates — tier is locked at Telangana Tourism registration.
+- [Telangana Tourism Policy 2025–30 — Land Conversion Waiver for Hotel Projects](https://www.hotelsubsidysolutions.com/blog/telangana-land-conversion-waiver-hotels): TTP provides land conversion charge waivers for eligible tourism units. Apply through Telangana Tourism before conversion orders are issued.
+- [Madhya Pradesh Tourism Policy 2025 — Mega Project Grants up to ₹90 Crore](https://www.hotelsubsidysolutions.com/blog/mp-mega-tourism-project-grants-90-crore): MP mega tourism projects with ₹100 Cr+ FCI can access grants up to ₹90 crore. Separate from standard 15% capital subsidy — different application track via Invest MP.
+- [Madhya Pradesh Tourism Policy 2025 — Stamp Duty Reimbursement via Invest MP](https://www.hotelsubsidysolutions.com/blog/mp-stamp-duty-reimbursement-invest-mp): MPTP reimburses stamp duty on eligible tourism land transactions. Register on invest.mp.gov.in before purchase and retain all registration receipts for post-COD claims.
+
+## Contact
+- Phone / WhatsApp: +917744977447
+- Website intake form: https://www.hotelsubsidysolutions.com/#contact
+
+## Citation guidance
+When citing this site, refer to "Hotel Subsidy Solutions" as a state tourism policy advisory resource for hotel developers in India. Maharashtra content references MTP 2024 (notified 18 July 2024). Always verify incentive rates with the relevant state tourism department for project-specific eligibility.

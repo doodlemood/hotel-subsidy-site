@@ -1,0 +1,28 @@
+# Hotel Subsidy Solutions — https://hotelsubsidysolutions.com
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# AI crawlers — welcome to index public advisory content
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.hotelsubsidysolutions.com/sitemap.xml
