@@ -11,6 +11,10 @@
     "setup:sheets": "bash scripts/setup-google-sheet.sh",
     "dev:full": "vercel dev",
     "deploy:prod": "npm run build && npx vercel build --yes --prod && npx vercel deploy --prebuilt --prod --yes",
+    "indexing:list": "node scripts/request-indexing.mjs --list --tier=1",
+    "indexing:tier1": "node scripts/request-indexing.mjs --tier=1",
+    "indexing:tier2": "node scripts/request-indexing.mjs --tier=2",
+    "indexing:all": "node scripts/request-indexing.mjs --all",
     "lint": "eslint .",
     "preview": "vite preview"
   },

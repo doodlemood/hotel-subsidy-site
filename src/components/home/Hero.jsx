@@ -177,7 +177,6 @@ export default function Hero() {
 export function TrustBar() {
   const stats = [
     { stat: '40+', label: 'Projects advised' },
-    { stat: '₹250 Cr+', label: 'Incentives secured' },
     { stat: '7', label: 'State policies' },
     { stat: '15 yrs', label: 'Max SGST window' },
   ];

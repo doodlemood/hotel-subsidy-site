@@ -463,7 +463,7 @@ body {
 }
 
 @media (min-width: 640px) {
-  .stat-grid { grid-template-columns: repeat(4, 1fr); }
+  .stat-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 .stat-cell {
